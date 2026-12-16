@@ -11,7 +11,7 @@ def multiply(a, b):
 
 @app.get("/")
 def home():
-    return {"message": "MLOps Project is running!"}
+    return {"message": "MLOps CD Pipeline Updated!"}
 
 @app.get("/add")
 def addition(a: int, b: int):
